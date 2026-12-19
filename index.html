@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080D16">
+    <title>Mundo Cases | Catálogo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <a class="brand" href="./">
+           <img class="brand-logo" src="logo.webp" alt="Mundo Cases">
+            <span>
+                <strong>MUNDO CASES</strong>
+                <small>CATÁLOGO OFICIAL</small>
+            </span>
+        </a>
+        <span class="catalog-label">PRODUCTOS</span>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <span class="eyebrow">BIENVENIDO A MUNDO CASES</span>
+            <h1>Encuentra lo que<br><span>buscas.</span></h1>
+            <p>Explora nuestro catálogo y encuentra accesorios para tu dispositivo.</p>
+        </section>
+
+        <section class="search-section">
+            <label class="search-box">
+                <span>⌕</span>
+                <input id="searchInput" type="search"
+                    placeholder="Buscar por nombre, marca o modelo...">
+            </label>
+
+            <div class="filters">
+                <select id="categoryFilter">
+                    <option value="">Todas las categorías</option>
+                </select>
+
+                <select id="brandFilter">
+                    <option value="">Todas las marcas</option>
+                </select>
+
+                <select id="modelFilter">
+                    <option value="">Todos los modelos</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="recent">Más recientes</option>
+                    <option value="price-asc">Menor precio</option>
+                    <option value="price-desc">Mayor precio</option>
+                    <option value="name">Nombre A-Z</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="results-heading">
+
+<section class="services-section">
+    <div class="section-heading">
+        <span class="eyebrow">MUNDO CASES · SERVICIO TÉCNICO</span>
+        <h2>Soluciones para tu dispositivo.</h2>
+        <p>También contamos con servicios especializados de reparación y mantenimiento.</p>
+    </div>
+
+    <div class="services-grid">
+
+        <article class="service-card">
+            <div class="service-icon">🔋</div>
+            <h3>Cambio de baterías</h3>
+            <p>Reemplazo de baterías para recuperar la autonomía de tu dispositivo.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>Cambio de pantallas</h3>
+            <p>Reparación y sustitución de pantallas dañadas.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">🔌</div>
+            <h3>Pines de carga</h3>
+            <p>Reparación y reemplazo de conectores de carga.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">🔍</div>
+            <h3>Diagnóstico de fallas en la placa</h3>
+            <p>Identificación de problemas electrónicos en la placa del dispositivo.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">⚙️</div>
+            <h3>Microsoldaduras</h3>
+            <p>Trabajos de precisión para reparar componentes electrónicos.</p>
+        </article>
+
+    </div>
+</section>
+
+            <div>
+                <h2>Nuestros productos</h2>
+                <p id="resultCount">Cargando catálogo...</p>
+            </div>
+        </section>
+
+        <div id="productGrid" class="product-grid">
+            <div class="loading">Cargando productos...</div>
+        </div>
+
+        <div id="emptyState" class="empty-state" hidden>
+            <div class="empty-icon">⌕</div>
+            <h3>No encontramos productos</h3>
+            <p>Prueba con otra búsqueda o cambia los filtros.</p>
+            <button id="clearFilters" class="button secondary">
+                Limpiar filtros
+            </button>
+        </div>
+
+        <div id="errorState" class="error-state" hidden>
+            No fue posible cargar el catálogo. Intenta nuevamente más tarde.
+        </div>
+    </main>
+
+    <footer class="footer">
+        <strong>MUNDO CASES</strong>
+        <span>Catálogo digital · TechBusiness</span>
+    </footer>
+</body>
+</html>
